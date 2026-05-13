@@ -1,0 +1,11 @@
+import customtkinter as ctk
+ctk. set_appearance_mode("dark")
+ctk. set_default_color_theme("blue")
+app = ctk.CTk()
+app.title("App 4: Modern UI")
+app.geometry("400x240")
+button = ctk.CTkButton(app, text="Modern Button", command=lambda: print("Clicked"))
+button.pack (pady=20)
+checkbox = ctk.CTkCheckBox(app, text="Enable Feature")
+checkbox. pack (pady=20)
+app.mainloop()
